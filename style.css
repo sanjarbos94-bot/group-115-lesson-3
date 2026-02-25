@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+.loh {
+    width: 1110px;
+    height: auto;
+    margin: 0 auto;
+}
+
+
+.box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.pox {
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 100%;
+    color: #212121;
+    margin: 30px;
+}
+
+
+.link-btn {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 100%;
+    color: #424242;
+    text-decoration: none;
+}
+
+.card {
+    width: 120px;
+    height: 120px;
+    border-radius: 4px;
+    border: 1px solid #c7c7c7;
+    padding: 10px 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    filter: drop-shadow(0 0 0.75rem  #00000040 );
+    flex-wrap: wrap;
+    font-size: 13px;
+    font-weight: 500;
+    color: #212121;
+    margin-bottom: 40px;
+}
+
+
+.card-image {
+    width: 100%;
+}
+
+.card-titel {
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 100%;
+    color: #212121;
+}
+
+.lox {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 1200px;
+}
+
+.uty {
+    width:320px ;
+    height: 60px;
+    background-color: #DC4433;
+    gap: 10px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-right: 86px;
+    padding-left: 86px;
+    border-radius: 4px;
+    margin: auto;
+}
+
+.ibra-TV {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 100%;
+    color: #ffffff;
+    
+}
